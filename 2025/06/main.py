@@ -41,11 +41,6 @@ def parse_file_right_to_left(path: Path) -> tuple[list[str], list[str]]:
         problems.append((current_values,current_operator))
     return problems
 
-
-
-
-
-
 @timer
 def solve(right_to_left: bool = False) -> int:
     total = 0
