@@ -68,10 +68,10 @@ def solve(only_twice: bool) -> int:
 
 
 def main() -> None:
-    print("Result 1:")
-    print(solve(True))
-    print("Result 2:")
-    print(solve(False))
+    print("Part 1:")
+    solve(True)
+    print("Part 2:")
+    solve(False)
 
 if __name__ == "__main__":
     main()

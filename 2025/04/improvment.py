@@ -91,10 +91,10 @@ def solve(should_loop: bool = False) -> int:
 
 
 def main() -> None:
-    print("Result 1:")
-    print(solve(should_loop=False))
-    print("Result 2:")
-    print(solve(should_loop=True))
+    print("Part 1:")
+    solve(should_loop=False)
+    print("Part 2:")
+    solve(should_loop=True)
 
 
 if __name__ == "__main__":

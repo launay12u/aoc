@@ -67,9 +67,9 @@ def solve(count_all_crossings: bool = False) -> int:
 
 
 def main() -> None:
-    print("Result 1:")
+    print("Part 1:")
     print(solve(count_all_crossings=False))
-    print("Result 2:")
+    print("Part 2:")
     print(solve(count_all_crossings=True))
 
 if __name__ == "__main__":

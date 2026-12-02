@@ -64,10 +64,10 @@ def solve(should_retry: bool = False) -> int:
 
 
 def main() -> None:
-    print("Result 1:")
-    print(solve())
-    print("Result 2:")
-    print(solve(True))
+    print("Part 1:")
+    solve()
+    print("Part 2:")
+    solve(True)
 
 if __name__ == "__main__":
     main()

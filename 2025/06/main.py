@@ -55,10 +55,10 @@ def solve(right_to_left: bool = False) -> int:
 
 
 def main() -> None:
-    print("Result 1:")
-    print(solve())
-    print("Result 2:")
-    print(solve(right_to_left=True))
+    print("Part 1:")
+    solve()
+    print("Part 2:")
+    solve(right_to_left=True)
 
 if __name__ == "__main__":
     main()

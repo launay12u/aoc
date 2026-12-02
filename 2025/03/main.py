@@ -48,10 +48,10 @@ def solve(action=12) -> int:
 
 
 def main() -> None:
-    print("Result 1:")
-    print(solve(2))
-    print("Result 2:")
-    print(solve(12))
+    print("Part 1:")
+    solve(2)
+    print("Part 2:")
+    solve(12)
 
 if __name__ == "__main__":
     main()
